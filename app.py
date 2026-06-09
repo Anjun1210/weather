@@ -47,7 +47,7 @@ def webhook():
                     f"🔹 氣溫範圍：{weather_info['min_temp']}°C ~ {weather_info['max_temp']}°C\n"
                     f"🔹 降雨機率：{weather_info['pop']}%\n"
                     f"🔹 舒適度感受：{weather_info['ci']}\n\n"
-                    f"💡 提示：點選選單可以取得 AI 穿搭建議喔！"
+                    f"💡 提示：詢問穿甚麼可以取得 AI 穿搭建議喔！"
                 )
                 log_user_query(user_id, city, "天氣查詢")
             else:
